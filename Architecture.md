@@ -444,11 +444,6 @@ type Config struct {
     GitHubClientID     string `env:"GITHUB_CLIENT_ID"`
     GitHubClientSecret string `env:"GITHUB_CLIENT_SECRET"`
 
-    // Rate limiting
-    RateLimit int `env:"RATE_LIMIT" default:"1000"`
-
-    // CORS
-    AllowedOrigins []string `env:"ALLOWED_ORIGINS" separator:","`
 }
 ```
 

@@ -186,7 +186,7 @@ docker-compose restart
 
 - **GitHub Issues**: [Report bugs and request features](https://github.com/p8labs/trackion/issues)
 - **Documentation**: Browse this wiki for detailed guides
-- **Email**: hello@p8labs.dev for direct support
+- **Email**: hello@p8labs.tech for direct support
 
 ## What's Next?
 

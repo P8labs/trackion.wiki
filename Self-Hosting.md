@@ -722,7 +722,7 @@ openssl s_client -connect yourdomain.com:443
 
 - **GitHub Issues**: [Report problems](https://github.com/p8labs/trackion/issues)
 - **Documentation**: This wiki
-- **Email**: hello@p8labs.dev
+- **Email**: hello@p8labs.tech
 - **Community**: GitHub Discussions
 
 This guide provides comprehensive coverage for self-hosting Trackion in various environments, from development to production-scale deployments.

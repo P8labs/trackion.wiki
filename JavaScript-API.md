@@ -24,27 +24,6 @@ Add the tracking script to your website's `<head>` section:
 - `/t.js` - Full version (~8KB, includes debugging)
 - `/t.min.js` - Minified version (~4KB, production ready)
 
-### Configuration Attributes
-
-Configure tracking behavior via script tag attributes:
-
-```html
-<script
-  src="https://your-server.com/t.js"
-  data-project="your-project-key"
-  data-auto-track="true"
-  data-batch-size="10"
-  data-flush-interval="5000"
-></script>
-```
-
-**Available Attributes**:
-
-- `data-project`: Project API key (required)
-- `data-auto-track`: Enable auto page view tracking (default: true)
-- `data-batch-size`: Events per batch (default: 10)
-- `data-flush-interval`: Batch send interval in ms (default: 5000)
-
 ## Automatic Tracking
 
 ### Page Views
@@ -565,18 +544,3 @@ console.log("Project key:", trackion.config.projectKey);
 // Ensure your server allows your domain
 // Check CORS headers in network tab
 ```
-
-### Debug Mode
-
-Enable comprehensive debugging:
-
-```html
-<script
-  src="https://your-server.com/t.js"
-  data-project="your-key"
-  data-debug="true"
-  data-verbose="true"
-></script>
-```
-
-This JavaScript API provides comprehensive tracking capabilities while maintaining simplicity and performance for developers integrating Trackion into their applications.
