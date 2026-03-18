@@ -13,28 +13,58 @@ Trackion helps you understand what's happening in your applications by providing
 
 ### Analytics Tracking
 
-Monitor your website or application with automatic page view tracking, session management, and user engagement metrics. Get insights into how users interact with your application.
+Monitor your website or application with automatic page view tracking, session management, and user engagement metrics. Get insights into how users interact with your application in real-time.
 
 ### Custom Events
 
-Track any action or workflow in your application using a simple REST API. From user signups to complex business processes - if it's important to your business, you can track it.
+Track any action or workflow in your application using a simple REST API. From user signups to complex business processes - if it's important to your business, you can track it with flexible JSONB properties.
 
 ### Real-time Dashboard
 
-View all your metrics in a clean, minimal dashboard inspired by tools like Pi-hole. See what's happening in your application right now, not hours later.
+View all your metrics in a clean, minimal dashboard built with React and TypeScript. See what's happening in your application right now, not hours later.
 
 ### Developer Experience
 
-- Simple integration with one script tag
-- RESTful API for custom events
-- Comprehensive documentation
-- No vendor lock-in
+- **Simple Integration**: One script tag to get started
+- **RESTful API**: Clean API for custom events
+- **Multiple Projects**: Manage multiple applications
+- **Open Source**: MIT licensed, completely transparent
+- **Self-Hosted**: Complete data ownership and privacy
+
+## Architecture Overview
+
+**Backend**: Go with Chi router and PostgreSQL
+**Frontend**: React with TypeScript and Tailwind CSS  
+**Tracking**: Lightweight JavaScript SDK (~4KB minified)
+**Deployment**: Docker Compose with reverse proxy support
+
+```bash
+# Get started in 2 minutes
+git clone https://github.com/p8labs/trackion
+cd trackion && docker-compose up -d
+
+# Dashboard: http://localhost:3000
+# API: http://localhost:8000
+```
 
 ## Current Status
 
-::: warning Note
-**Workflows and Pipelines** are not yet supported. Trackion currently focuses on analytics tracking and custom events. Advanced workflow orchestration features are planned for future releases.
-:::
+✅ **Production Ready Features**:
+
+- Real-time analytics and page view tracking
+- Custom event tracking with flexible properties
+- Multi-project management with API keys
+- GitHub OAuth authentication
+- Self-hosted deployments with PostgreSQL
+- React dashboard with real-time insights
+- JavaScript SDK with automatic session management
+
+🚧 **In Development**:
+
+- Advanced workflow and pipeline tracking
+- Enhanced data visualizations
+- Real-time notifications
+- Performance monitoring features
 
 ## What's Different?
 
@@ -44,16 +74,59 @@ Unlike other analytics solutions, Trackion is:
 - **Developer-focused** - Built by developers, for developers
 - **Minimal** - No bloated features you don't need
 - **Fast** - Lightweight tracking with minimal overhead
-- **Open Source** - MIT licensed, completely transparent
+- **Open Source** - MIT licensed, audit the code
+- **Privacy-First** - No cookies, no fingerprinting, no vendor lock-in
 
 ## Use Cases
 
-- **Web Analytics** - Track page views, user sessions, and engagement
-- **Application Monitoring** - Monitor key user actions and flows
-- **Business Metrics** - Track conversions, signups, and custom KPIs
-- **Performance Insights** - Understand how users interact with your app
+### Web Analytics
+
+Track page views, user sessions, bounce rates, and user engagement across your website with automatic page view detection.
+
+### Application Monitoring
+
+Monitor key user actions, form submissions, API calls, and application flows with custom event tracking.
+
+### Business Metrics
+
+Track conversions, signups, purchases, and custom KPIs with flexible properties and real-time reporting.
+
+### Performance Insights
+
+Understand how users interact with your application, identify bottlenecks, and optimize user experience.
+
+## Technology Stack
+
+- **Backend**: Go 1.21+ with Chi router
+- **Database**: PostgreSQL 15+ with JSONB support
+- **Frontend**: React 18 with TypeScript
+- **Styling**: Tailwind CSS with shadcn/ui components
+- **Authentication**: GitHub OAuth via Goth
+- **Deployment**: Docker with docker-compose
+- **Tracking**: Vanilla JavaScript SDK
 
 ## Getting Started
 
-Ready to add analytics to your application? Follow our [Quick Start Guide](/guide/quick-start) to be up and running in under 2 minutes.
+Ready to add analytics to your application?
 
+1. **[Quick Start](Quick-Start)** - Get up and running in 2 minutes
+2. **[API Reference](API-Reference)** - Complete REST API documentation
+3. **[JavaScript API](JavaScript-API)** - Client-side tracking guide
+4. **[Self Hosting](Self-Hosting)** - Production deployment options
+
+## Documentation
+
+This wiki contains comprehensive documentation:
+
+- **[Architecture](Architecture)** - Technical overview and system design
+- **[Database Schema](Database-Schema)** - Data model and optimization
+- **[Self Hosting](Self-Hosting)** - Deployment and production setup
+
+## Support & Community
+
+- **GitHub Repository**: [p8labs/trackion](https://github.com/p8labs/trackion)
+- **Issues**: Report bugs and request features
+- **Discussions**: Ask questions and share ideas
+- **Email**: hello@p8labs.dev
+
+Built with ❤️ by [P8Labs](https://p8labs.dev) under the MIT License.
