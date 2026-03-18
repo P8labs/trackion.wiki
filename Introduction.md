@@ -127,6 +127,3 @@ This wiki contains comprehensive documentation:
 - **GitHub Repository**: [p8labs/trackion](https://github.com/p8labs/trackion)
 - **Issues**: Report bugs and request features
 - **Discussions**: Ask questions and share ideas
-- **Email**: hello@p8labs.dev
-
-Built with ❤️ by [P8Labs](https://p8labs.dev) under the MIT License.

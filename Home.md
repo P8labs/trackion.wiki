@@ -68,9 +68,5 @@ Trackion is open source and welcomes contributions:
 
 - **Documentation**: This wiki
 - **GitHub Issues**: Bug reports and feature requests
-- **Email**: hello@p8labs.dev
+- **Email**: hello@p8labs.tech
 - **Community**: GitHub Discussions
-
----
-
-Built with ❤️ by [P8Labs](https://p8labs.dev) | Released under the [MIT License](https://github.com/p8labs/trackion/blob/main/LICENSE)
