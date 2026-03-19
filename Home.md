@@ -1,72 +1,31 @@
 # Trackion Documentation
 
-Welcome to the comprehensive documentation for **Trackion** - a lightweight telemetry infrastructure designed for developers who need real-time analytics and custom event tracking.
+Trackion is an open-source analytics stack for teams that want lightweight event tracking, a modern dashboard, and self-hosted data ownership.
 
-## 🚀 Quick Links
+## Start Here
 
-- **[Introduction](Introduction)** - What is Trackion and why use it?
-- **[Quick Start](Quick-Start)** - Get up and running in 2 minutes
-- **[API Reference](API-Reference)** - Complete REST API documentation
-- **[Self Hosting](Self-Hosting)** - Deploy Trackion on your infrastructure
-- **[Architecture](Architecture)** - Technical overview and system design
-- **[Database Schema](Database-Schema)** - Data model and database structure
-- **[JavaScript API](JavaScript-API)** - Frontend tracking integration
+- [Introduction](Introduction)
+- [Quick Start](Quick-Start)
+- [Self Hosting](Self-Hosting)
+- [API Reference](API-Reference)
+- [JavaScript API](JavaScript-API)
+- [Architecture](Architecture)
+- [Database Schema](Database-Schema)
 
-## 🏗️ Project Status
+## What You Get
 
-Trackion is actively developed and production-ready for:
+- Go backend with PostgreSQL
+- Event ingestion endpoints for browser/server tracking
+- Dashboard APIs for projects, analytics, and usage
+- Token login for self-host mode and GitHub OAuth for SaaS mode
+- Tracker script served by your own server at `/t.js` and `/t.min.js`
 
-- ✅ Real-time analytics and page view tracking
-- ✅ Custom event tracking via REST API
-- ✅ Self-hosted deployments with PostgreSQL
-- ✅ GitHub OAuth authentication
-- ✅ Multi-project management
-- ✅ Dashboard with real-time insights
+## Quick Reality Check
 
-### Upcoming Features
+Current default local ports:
 
-- 📋 Workflow and pipeline tracking
-- 📊 Advanced data visualization
-- 🔔 Real-time notifications and alerts
-- 📈 Performance analytics
+- API: `http://localhost:8000`
+- Web app (Vite dev): `http://localhost:5173`
+- PostgreSQL: `localhost:5432`
 
-## 🔧 Technology Stack
-
-- **Backend**: Go with Chi router
-- **Database**: PostgreSQL with connection pooling
-- **Frontend**: React with TypeScript and Tailwind CSS
-- **Authentication**: GitHub OAuth via Goth
-- **Deployment**: Docker with docker-compose
-- **Tracking**: Lightweight JavaScript SDK
-
-## 📦 Quick Installation
-
-The fastest way to get started:
-
-```bash
-# Clone the repository
-git clone https://github.com/p8labs/trackion
-cd trackion
-
-# Start with Docker Compose
-docker-compose up -d
-
-# Dashboard: http://localhost:3000
-# API Server: http://localhost:8000
-```
-
-## 🤝 Contributing
-
-Trackion is open source and welcomes contributions:
-
-- **GitHub Repository**: [p8labs/trackion](https://github.com/p8labs/trackion)
-- **License**: MIT
-- **Issues & Features**: Use GitHub Issues
-- **Discussions**: GitHub Discussions
-
-## 📞 Support
-
-- **Documentation**: This wiki
-- **GitHub Issues**: Bug reports and feature requests
-- **Email**: hello@p8labs.tech
-- **Community**: GitHub Discussions
+Use [Quick Start](Quick-Start) for development setup and [Self Hosting](Self-Hosting) for Docker deployment.
