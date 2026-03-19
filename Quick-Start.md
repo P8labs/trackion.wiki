@@ -2,6 +2,8 @@
 
 This page covers the fastest real setup for this repository.
 
+Want to evaluate Trackion before running infra? Start with [SaaS Guide](SaaS-Guide) first.
+
 ## Prerequisites
 
 - Go 1.26+

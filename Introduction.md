@@ -40,6 +40,7 @@ Trackion supports two runtime modes:
 
 ## Recommended Path
 
-1. Read [Quick Start](Quick-Start) for local setup.
+1. Try hosted mode first via [SaaS Guide](SaaS-Guide).
 2. Use [JavaScript API](JavaScript-API) to instrument your app.
-3. Use [Self Hosting](Self-Hosting) for Docker production deployment.
+3. Use [Quick Start](Quick-Start) for local setup.
+4. Use [Self Hosting](Self-Hosting) for Docker production deployment.

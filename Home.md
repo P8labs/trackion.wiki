@@ -5,6 +5,7 @@ Trackion is an open-source analytics stack for teams that want lightweight event
 ## Start Here
 
 - [Introduction](Introduction)
+- [SaaS Guide](SaaS-Guide)
 - [Quick Start](Quick-Start)
 - [Self Hosting](Self-Hosting)
 - [API Reference](API-Reference)
@@ -28,4 +29,4 @@ Current default local ports:
 - Web app (Vite dev): `http://localhost:5173`
 - PostgreSQL: `localhost:5432`
 
-Use [Quick Start](Quick-Start) for development setup and [Self Hosting](Self-Hosting) for Docker deployment.
+Use [SaaS Guide](SaaS-Guide) to try Trackion first, then follow [Quick Start](Quick-Start) and [Self Hosting](Self-Hosting) when you are ready to run your own stack.
